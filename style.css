@@ -1,5 +1,4 @@
-/* Genel */
-* { box-sizing: border-box; }
+ { box-sizing: border-box; }
 body { margin: 0; background: #fbf6ee; color: #3a2a33; font-family: "Segoe UI", Arial, sans-serif; line-height: 1.6; }
 h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: #4a2545; line-height: 1.25; }
 h1 { font-size: 40px; margin: 10px 0 14px; }
@@ -17,7 +16,6 @@ img { max-width: 100%; display: block; }
 button, .buton { display: inline-block; background: #a23b72; color: #fff; border: 0; border-radius: 6px; padding: 10px 18px; font: inherit; font-weight: bold; text-decoration: none; cursor: pointer; }
 button:hover, .buton:hover { background: #822e5b; }
 
-/* Üst menü */
 .ust-bilgi { background: #4a2545; padding: 14px 0; }
 .ust-icerik { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
 .logo { font-family: Georgia, "Times New Roman", serif; font-size: 26px; font-weight: bold; color: #fff; text-decoration: none; }
@@ -26,7 +24,6 @@ button:hover, .buton:hover { background: #822e5b; }
 .ana-menu a:hover, .ana-menu a.aktif { color: #ffb703; border-bottom: 2px solid #ffb703; }
 .ust-bilgi button { background: #ffb703; color: #4a2545; padding: 8px 14px; font-size: 14px; }
 
-/* Ana sayfa */
 .tanitim { padding: 45px 0 30px; }
 .tanitim-ic { display: flex; flex-wrap: wrap; align-items: center; gap: 30px; }
 .tanitim-yazi { width: 50%; }
@@ -46,7 +43,6 @@ button:hover, .buton:hover { background: #822e5b; }
 .kart h3 { margin: 0 0 8px; font-size: 20px; }
 .kart p { margin: 0; font-size: 15px; color: #6b5a63; }
 
-/* Kutu ve liste */
 .kutu { padding: 24px; }
 .kutu label { display: block; margin: 16px 0 4px; font-size: 14px; font-weight: bold; }
 .kutu input[type="text"] { flex: 1; padding: 9px 12px; border: 1px solid #d9c8ce; border-radius: 6px; font: inherit; }
@@ -54,12 +50,10 @@ button:hover, .buton:hover { background: #822e5b; }
 .liste-kutusu { list-style: none; padding: 0; }
 .liste-kutusu li { background: #fbf6ee; border-left: 4px solid #a23b72; margin-bottom: 8px; padding: 8px 12px; }
 
-/* Sayfa başlığı */
 .sayfa-baslik { background: #f6e9f0; border-bottom: 1px solid #eadfd4; padding: 36px 0; }
 .sayfa-baslik h1 { margin: 6px 0 8px; }
 .sayfa-baslik p { margin-bottom: 0; color: #6b5a63; }
 
-/* Tarifler */
 .tarif { display: flex; flex-wrap: wrap; overflow: hidden; margin-bottom: 28px; }
 .tarif-foto { width: 36%; }
 .tarif-foto img { width: 100%; height: 100%; object-fit: cover; }
@@ -67,13 +61,11 @@ button:hover, .buton:hover { background: #822e5b; }
 .tarif-yazi h2 { margin: 0 0 4px; font-size: 28px; }
 .sure { margin: 0; font-size: 14px; color: #857079; }
 
-/* Galeri */
 .galeri { display: flex; flex-wrap: wrap; gap: 20px; }
 .foto-kart { width: 31%; overflow: hidden; }
 .foto-kart img { width: 100%; height: 200px; object-fit: cover; }
 .foto-kart .foto-yazi { margin: 0; padding: 12px; text-align: center; font-family: Georgia, "Times New Roman", serif; color: #4a2545; }
 
-/* Hakkımda ve iletişim */
 .iki-sutun { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px; }
 .iki-sutun .kutu { width: 47%; }
 .detay { padding: 12px 14px; background: #fbf6ee; border-left: 4px solid #a23b72; }
@@ -85,10 +77,8 @@ button:hover, .buton:hover { background: #822e5b; }
 .sonuc.hata { color: #b3261e; }
 .sonuc.basarili { color: #2e7d32; }
 
-/* Alt bilgi */
 .alt-bilgi { background: #4a2545; color: #f3e6ef; text-align: center; font-size: 14px; padding: 22px 20px; margin-top: 20px; }
 
-/* Koyu tema */
 .koyu { background: #241722; color: #f3e6ef; }
 .koyu h1, .koyu h2, .koyu h3, .koyu .logo, .koyu .foto-kart .foto-yazi { color: #fff; }
 .koyu a, .koyu .etiket { color: #ff9ecb; }
@@ -100,7 +90,6 @@ button:hover, .buton:hover { background: #822e5b; }
 .koyu .liste-kutusu li, .koyu .detay { background: #241722; }
 .koyu input, .koyu textarea { background: #241722; color: #f3e6ef; border-color: #5a4055; }
 
-/* Mobil */
 @media (max-width: 700px) {
   h1 { font-size: 30px; }
   .ust-icerik { flex-direction: column; }
