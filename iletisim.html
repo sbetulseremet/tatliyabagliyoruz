@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim | Tatlıya Bağlıyoruz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================== ÜST MENÜ ================== -->
+  <header class="ust-bilgi">
+    <div class="ust-icerik sayfa">
+
+      <a class="logo" href="index.html">tatlıya bağlıyoruz</a>
+
+      <nav class="ana-menu">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="tarifler.html">Tarifler</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="hakkimda.html">Hakkımda</a>
+        <a href="iletisim.html" class="aktif">İletişim</a>
+        <a href="site-haritasi.html">Site Haritası</a>
+      </nav>
+
+      <button id="temaDugmesi" type="button">Tema değiştir</button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================== SAYFA BAŞLIĞI ================== -->
+    <section class="sayfa-baslik">
+      <div class="sayfa">
+        <h1>İletişim</h1>
+        <p>Bir tarif önerin ya da sormak istediğin bir şey varsa yazabilirsin.</p>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="sayfa iki-sutun">
+
+        <!-- ================== İLETİŞİM BİLGİSİ ================== -->
+        <article class="kutu">
+          <h2>Bana ulaş</h2>
+          <p>E-posta: <a href="mailto:ornek@eposta.com">ornek@eposta.com</a></p>
+          <p>Bu form sadece kontrol yapıyor, gerçekten e-posta göndermiyor.</p>
+        </article>
+
+        <!-- ================== MESAJ FORMU ================== -->
+        <article class="kutu">
+          <p class="etiket">MESAJ FORMU</p>
+          <h2>Mesaj bırak</h2>
+
+          <form id="iletisimForm" class="form">
+            <label for="ad">Adın</label>
+            <input id="ad" name="ad" type="text" placeholder="Adın ve soyadın">
+
+            <label for="eposta">E-posta</label>
+            <input id="eposta" name="eposta" type="email" placeholder="ornek@eposta.com">
+
+            <label for="mesaj">Mesajın</label>
+            <textarea id="mesaj" name="mesaj" rows="4" placeholder="Mesajını buraya yaz"></textarea>
+
+            <button id="gonderDugmesi" type="button">Mesajı gönder</button>
+          </form>
+
+          <p id="mesajSonuc" class="sonuc"></p>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================== ALT BİLGİ ================== -->
+  <footer class="alt-bilgi">
+    © 2026 Sultan Betül Şeremet | Web Tasarım Projesi. Tüm Hakları Saklıdır.
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="iletisim.js"></script>
+</body>
+</html>
