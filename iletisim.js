@@ -19,10 +19,8 @@ function formuGonder() {
   if (adDegeri.length < 3) {
     mesajSonuc.textContent = "Lütfen adını en az 3 harfle yaz.";
     mesajSonuc.className = "sonuc hata";
-  } else if (epostaDegeri.indexOf("@") === -1) {
-    mesajSonuc.textContent = "Geçerli bir e-posta adresi yaz (içinde @ işareti olsun).";
-    mesajSonuc.className = "sonuc hata";
-  } else if (mesajDegeri.length < 10) {
+  }
+ else if (mesajDegeri.length < 10) {
     mesajSonuc.textContent = "Mesajın en az 10 karakter olsun.";
     mesajSonuc.className = "sonuc hata";
   } else {
